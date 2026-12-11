@@ -2,9 +2,11 @@
 
 An Android emergency app that sends an SOS when you **shake your phone 3 times**. It texts your emergency contact a live-tracking link, and streams your location to a Node.js server so they can follow you on a map. Built for a college hackathon (**1st place**).
 
-![Home page](images/homepage.jpeg)
-![Message Alert](images/message.jpeg)
-![Tracking page](images/tracking.jpeg)
+<p align="center">
+  <img src="images/homepage.jpeg" width="240" alt="App home screen">
+  <img src="images/message.jpeg" width="240" alt="SOS message sent to the emergency contact">
+  <img src="images/tracking.jpeg" width="240" alt="Live tracking page">
+</p>
 
 **Live server:** https://shake-server.onrender.com
 *(Free-tier hosting, so the first request after a quiet period can take up to a minute while the server wakes up.)*
