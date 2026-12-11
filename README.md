@@ -8,6 +8,8 @@ An Android emergency app that sends an SOS when you **shake your phone 3 times**
   <img src="images/tracking.jpeg" width="240" alt="Live tracking page">
 </p>
 
+> **Trying the app:** Android may block installing this app from an APK file because it uses the SMS permission. To run it, open `android-app/` in Android Studio and run it on your phone over USB.
+
 **Live server:** https://shake-server.onrender.com
 *(Free-tier hosting, so the first request after a quiet period can take up to a minute while the server wakes up.)*
 
