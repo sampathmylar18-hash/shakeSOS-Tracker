@@ -53,7 +53,7 @@
 
         async function update() {
             if (!id) {
-                info.textContext = "No alert id in the link";
+                info.textContent = "No alert id in the link";
                 return;
             }
             try {
@@ -83,7 +83,7 @@
                 info.textContent = "Alert " + id + " | " + data.lat.toFixed(5) + ", " +
                     data.lng.toFixed(5) + " | updated " + secs + "s ago";
             } catch (e) {
-                info.textContext = "cannot reach server....";
+                info.textContent = "cannot reach server....";
             }
         }
 
