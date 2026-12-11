@@ -4,7 +4,7 @@ An Android emergency app that sends an SOS when you **shake your phone 3 times**
 
 ![Home page](images/homepage.jpeg)
 ![Message Alert](images/message.jpeg)
-![Tracking page](images/tarcking.jpeg)
+![Tracking page](images/tracking.jpeg)
 
 **Live server:** https://shake-server.onrender.com
 *(Free-tier hosting, so the first request after a quiet period can take up to a minute while the server wakes up.)*
